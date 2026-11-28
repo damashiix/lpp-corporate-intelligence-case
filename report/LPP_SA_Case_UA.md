@@ -1,3 +1,8 @@
+[LPP_SA_Case_UA.md](https://github.com/user-attachments/files/35546347/LPP_SA_Case_UA.md)
+[🇬🇧 English](LPP_SA_Case_EN.md) | [🇵🇱 Polski](LPP_SA_Case_PL.md) | [🇺🇦 Українська](LPP_SA_Case_UA.md)
+
+---
+
 # LPP S.A. — Corporate Intelligence / Business Intelligence Case
 
 **Автор:** [Damashii]  
